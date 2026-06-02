@@ -1,5 +1,5 @@
 # type_b_crashes/L3/pipeline_c.py
-from type_b_crashes.L3.pipeline_b import run_stage_b
+from pipeline_b import run_stage_b
 
 
 def summarize(samples: list[dict]) -> dict:

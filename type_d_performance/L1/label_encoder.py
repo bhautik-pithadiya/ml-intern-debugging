@@ -9,9 +9,8 @@ def encode_labels_slow(labels: list[str]) -> list[int]:
     """
     unique_labels = sorted(set(labels))
     encoded = []
-    for label in labels:
-        idx = unique_labels.index(label)  # BUG LINE 9: O(n) per item
-        encoded.append(idx)
+    label_to_id = {label: idx for idx, label in enumerate(unique_labels)}
+    encoded = [label_to_id[label] for label in labels]
     return encoded
 
 

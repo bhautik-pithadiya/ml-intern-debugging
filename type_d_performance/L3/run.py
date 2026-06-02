@@ -1,6 +1,6 @@
 # type_d_performance/L3/run.py
 import tracemalloc
-from type_d_performance.L3.accumulator import process_batches_slow, process_batches_fast
+from accumulator import process_batches_slow, process_batches_fast
 
 print("=== Slow (memory accumulation) ===")
 tracemalloc.start()

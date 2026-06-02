@@ -1,6 +1,6 @@
 # type_a_logic/L2/run.py
 import numpy as np
-from type_a_logic.L2.normalizer import mean_normalize
+from normalizer import mean_normalize
 
 X = np.array([
     [1.0, 200.0, 0.5],

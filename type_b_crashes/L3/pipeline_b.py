@@ -1,5 +1,5 @@
 # type_b_crashes/L3/pipeline_b.py
-from type_b_crashes.L3.pipeline_a import load_samples
+from pipeline_a import load_samples
 
 
 def enrich_samples(samples: list[dict]) -> list[dict]:

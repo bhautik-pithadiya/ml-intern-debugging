@@ -1,5 +1,5 @@
 # type_a_logic/L1/run.py
-from type_a_logic.L1.metrics import calculate_accuracy
+from metrics import calculate_accuracy
 
 y_true = [0, 1, 1, 0, 1, 0, 1, 0, 1, 1]
 y_pred = [0, 1, 1, 0, 1, 0, 1, 0, 1, 1]  # perfect predictions

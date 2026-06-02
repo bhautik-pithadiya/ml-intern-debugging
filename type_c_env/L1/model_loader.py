@@ -1,15 +1,14 @@
 # type_c_env/L1/model_loader.py
 import os
 from pathlib import Path
-
+from dotenv import load_dotenv
 
 def get_model_path() -> Path:
     """
     BUG: os.environ["MODEL_PATH"] raises KeyError if env var not set.
-    Fix option 1: export MODEL_PATH=/tmp/model.pkl in shell
-    Fix option 2: use python-dotenv: from dotenv import load_dotenv; load_dotenv()
     """
-    model_path = os.environ["MODEL_PATH"]  # BUG: KeyError if not set
+    load_dotenv() 
+    model_path = os.environ.get("MODEL_PATH")
     return Path(model_path)
 
 

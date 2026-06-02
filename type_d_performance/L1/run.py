@@ -1,5 +1,5 @@
 # type_d_performance/L1/run.py
-from type_d_performance.L1.label_encoder import benchmark
+from label_encoder import benchmark
 result = benchmark(n=5000)
 print(f"Slow (O(n²)): {result['slow_seconds']:.4f}s")
 print(f"Fast (O(n)):  {result['fast_seconds']:.6f}s")

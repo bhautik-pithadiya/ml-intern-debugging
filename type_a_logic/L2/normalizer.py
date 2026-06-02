@@ -6,11 +6,10 @@ def mean_normalize(X: np.ndarray) -> np.ndarray:
     """
     Apply mean normalization: (X - mean) / std per feature (column).
     BUG LINE 11: axis=1 computes stats per row instead of per column.
-    Fix: change both axis=1 to axis=0.
     """
     # BUG LINE 11: axis=1 should be axis=0
-    mean = np.mean(X, axis=1, keepdims=True)
-    std = np.std(X, axis=1, keepdims=True) + 1e-8
+    mean = np.mean(X, axis=0, keepdims=True)
+    std = np.std(X, axis=0, keepdims=True) + 1e-8
     return (X - mean) / std
 
 

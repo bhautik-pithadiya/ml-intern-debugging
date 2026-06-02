@@ -10,11 +10,10 @@ DATA_PATH = Path(__file__).parent / "data" / "features.csv"
 def train_epochs_slow(n_epochs: int = 50) -> float:
     """
     BUG LINE 12: pd.read_csv() inside loop -> reads file n_epochs times.
-    Fix: move the read to before the loop.
     """
     total_loss = 0.0
+    df = pd.read_csv(DATA_PATH)
     for epoch in range(n_epochs):
-        df = pd.read_csv(DATA_PATH)  # BUG LINE 12: file read every epoch
         X = df.drop(columns=["label"]).values
         y = df["label"].values
         loss = float(np.mean((X.mean(axis=1) - y) ** 2))
